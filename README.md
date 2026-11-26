@@ -41,7 +41,7 @@ its own page at `/mananam/your-title-here/`. Nothing else needs editing.
 | `_layouts/mananam.html` | The frame around a single piece — nav, title, footer. |
 | `writing.html` | The Mananam index. Lists everything in `_mananam/` automatically. |
 | `style.css` | All styling for the whole site. |
-| `index.html`, `research.html`, `portfolio.html`, `teaching.html`, `contact.html`, `appointments.html` | Ordinary HTML pages, edited by hand. |
+| `index.html`, `cv.html`, `research.html`, `portfolio.html`, `teaching.html`, `contact.html` | Ordinary HTML pages, edited by hand. `appointments.html` only redirects old links to Contact. Theme: the "B1" block at the end of `style.css`. |
 | `_config.yml` | Site settings. Rarely needs touching. |
 
 Note: the navigation menu is repeated at the top of each HTML page. If you add or

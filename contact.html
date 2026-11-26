@@ -6,6 +6,8 @@
   <title>Contact — Pavani Ayinampudi</title>
   <meta name="description" content="Get in touch with Pavani Ayinampudi — speaking invitations, advisory engagements, collaborations, and general enquiries." />
   <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,600;1,400&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet" />
 </head>
 <body>
 
@@ -30,7 +32,7 @@
     <div class="page-hero">
       <div class="section-label">Contact</div>
       <h1>Get in Touch</h1>
-      <p>Open to leadership roles, advisory engagements, speaking invitations, and research collaborations. Fill in the form or email directly.</p>
+      <p>Open to speaking invitations, faculty workshops, advisory engagements and research collaborations. Fill in the form or email directly.</p>
     </div>
 
     <section>
@@ -69,9 +71,10 @@
                 <option value="leadership">Leadership opportunity or role</option>
                 <option value="advisory">Advisory or consulting engagement</option>
                 <option value="collaboration">Research or program collaboration</option>
-                <option value="speaking">Speaking or workshop invitation</option>
+                <option value="speaking">Talk, workshop or FDP invitation</option>
                 <option value="ai-literacy">AI literacy program enquiry</option>
                 <option value="governance">Higher ed governance consultation</option>
+                <option value="cv">Request my full CV</option>
                 <option value="other">General enquiry</option>
               </select>
             </div>
@@ -139,7 +142,7 @@
 
 <footer>
   <div class="container">
-    <p>© 2025 Pavani Ayinampudi &nbsp;·&nbsp; <a href="mailto:pavania.harvard2025@gmail.com">pavania.harvard2025@gmail.com</a> &nbsp;·&nbsp; Hyderabad, India</p>
+    <p>© 2026 Pavani Ayinampudi &nbsp;·&nbsp; <a href="mailto:pavania.harvard2025@gmail.com">pavania.harvard2025@gmail.com</a> &nbsp;·&nbsp; Hyderabad, India &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/pavani-ayinampudi/" target="_blank" rel="noopener">LinkedIn</a></p>
   </div>
 </footer>
 
@@ -157,5 +160,8 @@
   }
 </script>
 
+<script>
+  (function(){var t=new URLSearchParams(location.search).get('topic');var s=document.getElementById('meeting-type');if(t&&s&&s.querySelector('option[value="'+t+'"]'))s.value=t;function cvHint(){var m=document.getElementById('c-message');m.placeholder=s.value==='cv'?'Who you are, your organisation, and what you need my CV for (for example: a role, a panel, a grant or a speaker profile).':'A brief description of what you would like to discuss...';}if(s){s.addEventListener('change',cvHint);cvHint();}})();
+</script>
 </body>
 </html>
