@@ -632,3 +632,15 @@ nav { background: rgba(252,250,246,0.96); }
 @media (max-width: 680px) {
   section > div[style*="grid-template-columns:1fr 1fr"] { grid-template-columns: 1fr !important; }
 }
+
+/* Video cards on the Portfolio page (25 Dec 2026) */
+.video-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:2rem; margin-top:1.8rem; }
+.video-card { color:var(--ink); text-decoration:none; display:block; }
+.video-thumb { position:relative; display:block; aspect-ratio:16/9; overflow:hidden; border:1px solid var(--border); }
+.video-thumb img { width:100%; height:100%; object-fit:cover; display:block; }
+.video-thumb::after { content:"\25B6\FE0E"; position:absolute; left:14px; bottom:14px; width:44px; height:44px; border-radius:50%; background:var(--accent); color:#fff; display:grid; place-items:center; font-size:16px; padding-left:3px; box-sizing:border-box; }
+.video-meta { display:block; margin-top:.9rem; font-size:.8rem; font-weight:600; color:var(--accent); }
+.video-card h4 { font-family:var(--head); font-weight:400; font-size:1.3rem; line-height:1.25; margin:.2rem 0 .4rem; }
+.video-card p { color:var(--mid); font-size:.95rem; line-height:1.6; }
+.video-card:hover h4, .video-card:focus-visible h4 { color:var(--accent); }
+@media (max-width:680px) { .video-grid { grid-template-columns:1fr; } }
